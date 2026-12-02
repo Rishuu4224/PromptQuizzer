@@ -54,7 +54,7 @@ PromptQuizzer/
 This project demonstrates fundamental JavaScript programming concepts, input validation, conditional logic, loops, functions, and browser-based interaction.
 
 ## Author
-Sarthak Singh
+Ritik 
 
 K.R. Mangalam University
 
